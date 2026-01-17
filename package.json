@@ -1,0 +1,20 @@
+{
+  "name": "dev-tinder",
+  "version": "1.0.0",
+  "description": "Tinder for developers",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon src/app.js"
+  },
+  "keywords": [
+    "Node",
+    "JS",
+    "Mongo",
+    "DB"
+  ],
+  "author": "Justin Joy",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
